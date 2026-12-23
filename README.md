@@ -32,7 +32,7 @@ CCVGAE is a deep learning framework for stable and interpretable analysis of sin
 
 ### Requirements
 - Python >= 3.9
-- PyTorch
+- PyTorch below 2.16: PyTorch 2.16 removed `torch.jit.script`, which PyTorch Geometric 2.8.1 still needs. `pip` picks a fitting version.
 - PyTorch Geometric
 - scanpy
 - anndata
