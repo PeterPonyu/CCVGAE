@@ -1,0 +1,9 @@
+torch<2.16
+torch_geometric
+numpy
+scanpy
+anndata
+scikit-learn
+psutil
+tqdm
+scvi-tools
